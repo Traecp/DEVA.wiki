@@ -1,0 +1,2 @@
+Welcome to the DEVA wiki!
+Your can find out here how to use Deva for analysis of XRD data recorded from area detectors. Actually this software deals with the XPAD detectors family. Of course any 2D detector can be implemented depending on your needs.
