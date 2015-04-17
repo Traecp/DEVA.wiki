@@ -12,4 +12,4 @@ You can find out here how to use Deva for analysis of XRD data recorded from are
 
 ## Pole Figure
 
-![Deva Pole figure plotting](http://i174.photobucket.com/albums/w116/duongbaotra/DEVA/Deva_11.png)
+![Deva Pole figure plotting](http://i174.photobucket.com/albums/w116/duongbaotra/DEVA/Pole_Figure_correct.png)
